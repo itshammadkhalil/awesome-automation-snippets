@@ -18,6 +18,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | [`snippets/shopify-order-parser.js`](snippets/shopify-order-parser.js) | Normalizes a Shopify orders webhook into a flat shape for alerts, sheets and CRM sync; missing fields never throw. |
 | [`snippets/openai-structured-output.js`](snippets/openai-structured-output.js) | Builds an OpenAI strict JSON-Schema structured-output request and parses the response, surfacing refusals as errors. |
 | [`snippets/cron-explainer.js`](snippets/cron-explainer.js) | Explains a 5-field cron expression in plain English and computes its next run time. |
+| [`snippets/url-health-checker.js`](snippets/url-health-checker.js) | Checks URL health with status, latency and a hard timeout; HEAD with GET fallback. |
 
 ## Why
 
