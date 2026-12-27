@@ -16,6 +16,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | [`snippets/csv-to-json.js`](snippets/csv-to-json.js) | Converts CSV text to objects, handling quoted fields, embedded commas/newlines and escaped quotes. |
 | [`snippets/whatsapp-template-builder.js`](snippets/whatsapp-template-builder.js) | Builds a WhatsApp Cloud API template-message payload with normalized phone number and header/body parameters. |
 | [`snippets/shopify-order-parser.js`](snippets/shopify-order-parser.js) | Normalizes a Shopify orders webhook into a flat shape for alerts, sheets and CRM sync; missing fields never throw. |
+| [`snippets/openai-structured-output.js`](snippets/openai-structured-output.js) | Builds an OpenAI strict JSON-Schema structured-output request and parses the response, surfacing refusals as errors. |
 
 ## Why
 
