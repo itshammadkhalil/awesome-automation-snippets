@@ -22,6 +22,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | [`snippets/pdf-text-extractor.js`](snippets/pdf-text-extractor.js) | Extracts text from simple PDFs (uncompressed and FlateDecode streams, Tj/TJ operators) with no dependencies. |
 | [`snippets/duplicate-event-guard.js`](snippets/duplicate-event-guard.js) | Skips duplicate webhook deliveries by remembering processed event IDs for a TTL window, with a memory cap. |
 | [`snippets/phone-normalizer.js`](snippets/phone-normalizer.js) | Normalizes customer-typed phone numbers to international format for WhatsApp/SMS APIs. |
+| [`snippets/whatsapp-link-builder.js`](snippets/whatsapp-link-builder.js) | Builds a WhatsApp click-to-chat (wa.me) link with an optional prefilled message from any phone number shape. |
 
 ## Why
 
