@@ -12,6 +12,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | [`snippets/n8n-error-alert-formatter.js`](snippets/n8n-error-alert-formatter.js) | Formats an n8n error-workflow payload into a readable Slack/WhatsApp/Telegram alert with a link to the failed execution. |
 | [`snippets/rate-limit-batch-sender.js`](snippets/rate-limit-batch-sender.js) | Sends a batch with bounded concurrency and a minimum interval between starts; one failure does not stop the batch. |
 | [`snippets/env-validator.js`](snippets/env-validator.js) | Validates environment variables at startup (required, number, boolean, URL, choices) and fails with one clear error listing every problem. |
+| [`snippets/retry-queue.js`](snippets/retry-queue.js) | Tiny in-memory job queue with exponential-backoff retries and a dead-letter list, so failed jobs never disappear silently. |
 
 ## Why
 
