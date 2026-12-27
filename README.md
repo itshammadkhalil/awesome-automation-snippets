@@ -14,6 +14,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | [`snippets/env-validator.js`](snippets/env-validator.js) | Validates environment variables at startup (required, number, boolean, URL, choices) and fails with one clear error listing every problem. |
 | [`snippets/retry-queue.js`](snippets/retry-queue.js) | Tiny in-memory job queue with exponential-backoff retries and a dead-letter list, so failed jobs never disappear silently. |
 | [`snippets/csv-to-json.js`](snippets/csv-to-json.js) | Converts CSV text to objects, handling quoted fields, embedded commas/newlines and escaped quotes. |
+| [`snippets/whatsapp-template-builder.js`](snippets/whatsapp-template-builder.js) | Builds a WhatsApp Cloud API template-message payload with normalized phone number and header/body parameters. |
 
 ## Why
 
