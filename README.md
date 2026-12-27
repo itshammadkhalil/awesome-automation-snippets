@@ -9,6 +9,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | --- | --- |
 | [`snippets/resilient-webhook-sender.js`](snippets/resilient-webhook-sender.js) | Sends a webhook with a timeout, retries on `429`/`5xx`/network errors, exponential backoff with jitter, and an idempotency key so receivers can safely deduplicate retries. |
 | [`snippets/verify-webhook-signature.js`](snippets/verify-webhook-signature.js) | Verifies an HMAC-SHA256 webhook signature (`sha256=<hex>`) against the raw body using a timing-safe comparison. |
+| [`snippets/n8n-error-alert-formatter.js`](snippets/n8n-error-alert-formatter.js) | Formats an n8n error-workflow payload into a readable Slack/WhatsApp/Telegram alert with a link to the failed execution. |
 
 ## Why
 
@@ -18,7 +19,7 @@ small building blocks for handling those cases without pulling in a framework.
 
 ## Roadmap
 
-- [ ] n8n error-workflow alert formatter
+- [x] n8n error-workflow alert formatter
 - [x] Signed webhook verification (HMAC) helper
 - [ ] Rate-limit aware batch sender
 
