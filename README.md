@@ -20,6 +20,7 @@ webhooks, AI agents, and workflow tools like n8n.
 | [`snippets/cron-explainer.js`](snippets/cron-explainer.js) | Explains a 5-field cron expression in plain English and computes its next run time. |
 | [`snippets/url-health-checker.js`](snippets/url-health-checker.js) | Checks URL health with status, latency and a hard timeout; HEAD with GET fallback. |
 | [`snippets/pdf-text-extractor.js`](snippets/pdf-text-extractor.js) | Extracts text from simple PDFs (uncompressed and FlateDecode streams, Tj/TJ operators) with no dependencies. |
+| [`snippets/duplicate-event-guard.js`](snippets/duplicate-event-guard.js) | Skips duplicate webhook deliveries by remembering processed event IDs for a TTL window, with a memory cap. |
 
 ## Why
 
