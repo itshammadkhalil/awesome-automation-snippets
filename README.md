@@ -1,7 +1,30 @@
 # Awesome Automation Snippets
 
-Practical, dependency-free snippets for building reliable automations with
-webhooks, AI agents, and workflow tools like n8n.
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![Snippets](https://img.shields.io/badge/snippets-16-blue.svg)](#snippets)
+[![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#why)
+
+Practical, dependency-free JavaScript snippets for building reliable
+automations with webhooks, WhatsApp, Shopify, AI agents, and workflow tools
+like n8n. Every snippet is a single file using only Node.js built-ins — copy
+it into your project and run it, no `npm install` needed.
+
+## Quick start
+
+```js
+import { sendWebhook } from './snippets/resilient-webhook-sender.js';
+
+await sendWebhook('https://example.com/hook', { orderId: 42 });
+// Retries on 429/5xx/network errors with backoff + jitter, and sends an
+// idempotency key so the receiver can safely deduplicate retries.
+```
+
+```js
+import { whatsappLink } from './snippets/whatsapp-link-builder.js';
+
+whatsappLink('0300 1234567', 'Hi, I want to place an order');
+// => https://wa.me/923001234567?text=Hi%2C%20I%20want%20to%20place%20an%20order
+```
 
 ## Snippets
 
@@ -32,12 +55,24 @@ small building blocks for handling those cases without pulling in a framework.
 
 ## Roadmap
 
-- [x] n8n error-workflow alert formatter
-- [x] Signed webhook verification (HMAC) helper
-- [x] Rate-limit aware batch sender
+- [ ] Stripe webhook signature verifier
+- [ ] Twilio SMS sender with delivery-status parsing
+- [ ] Telegram bot message formatter
+- [ ] Google Sheets append helper (service-account auth)
+- [ ] Supabase REST query builder
+
+Want one of these sooner, or have a snippet idea of your own? Open an issue
+or see [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## License
+
+[MIT](LICENSE) — use these snippets freely in personal and commercial
+projects.
 
 ## Author
 
 Built by [Muhammad Hammad Khalil](https://github.com/itshammadkhalil) —
 full-stack developer and automation engineer at
 [NovaStack Ltd](https://novastackltd.com).
+
+If a snippet here saved you time, a star helps other builders find it.
