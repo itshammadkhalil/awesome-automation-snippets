@@ -1,7 +1,7 @@
 # Awesome Automation Snippets
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Snippets](https://img.shields.io/badge/snippets-16-blue.svg)](#snippets)
+[![Snippets](https://img.shields.io/badge/snippets-19-blue.svg)](#snippets)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#why)
 
 Practical, dependency-free JavaScript snippets for building reliable
@@ -46,6 +46,9 @@ whatsappLink('0300 1234567', 'Hi, I want to place an order');
 | [`snippets/duplicate-event-guard.js`](snippets/duplicate-event-guard.js) | Skips duplicate webhook deliveries by remembering processed event IDs for a TTL window, with a memory cap. |
 | [`snippets/phone-normalizer.js`](snippets/phone-normalizer.js) | Normalizes customer-typed phone numbers to international format for WhatsApp/SMS APIs. |
 | [`snippets/whatsapp-link-builder.js`](snippets/whatsapp-link-builder.js) | Builds a WhatsApp click-to-chat (wa.me) link with an optional prefilled message from any phone number shape. |
+| [`snippets/stripe-webhook-verifier.js`](snippets/stripe-webhook-verifier.js) | Verifies a Stripe webhook signature (`t=...,v1=...`) without the Stripe SDK, with timestamp tolerance against replay attacks. |
+| [`snippets/telegram-message-formatter.js`](snippets/telegram-message-formatter.js) | Escapes Telegram MarkdownV2 correctly, formats key/value alerts, and sends them via the Bot API with readable errors. |
+| [`snippets/twilio-sms-sender.js`](snippets/twilio-sms-sender.js) | Sends an SMS through Twilio's REST API without the SDK — E.164 normalization, Messaging Service support, clear error codes. |
 
 ## Why
 
@@ -55,9 +58,9 @@ small building blocks for handling those cases without pulling in a framework.
 
 ## Roadmap
 
-- [ ] Stripe webhook signature verifier
-- [ ] Twilio SMS sender with delivery-status parsing
-- [ ] Telegram bot message formatter
+- [x] Stripe webhook signature verifier
+- [x] Twilio SMS sender with delivery-status parsing
+- [x] Telegram bot message formatter
 - [ ] Google Sheets append helper (service-account auth)
 - [ ] Supabase REST query builder
 
