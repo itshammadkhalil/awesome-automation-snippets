@@ -1,7 +1,7 @@
 # Awesome Automation Snippets
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
-[![Snippets](https://img.shields.io/badge/snippets-19-blue.svg)](#snippets)
+[![Snippets](https://img.shields.io/badge/snippets-20-blue.svg)](#snippets)
 [![Dependencies](https://img.shields.io/badge/dependencies-none-brightgreen.svg)](#why)
 
 Practical, dependency-free JavaScript snippets for building reliable
@@ -49,6 +49,7 @@ whatsappLink('0300 1234567', 'Hi, I want to place an order');
 | [`snippets/stripe-webhook-verifier.js`](snippets/stripe-webhook-verifier.js) | Verifies a Stripe webhook signature (`t=...,v1=...`) without the Stripe SDK, with timestamp tolerance against replay attacks. |
 | [`snippets/telegram-message-formatter.js`](snippets/telegram-message-formatter.js) | Escapes Telegram MarkdownV2 correctly, formats key/value alerts, and sends them via the Bot API with readable errors. |
 | [`snippets/twilio-sms-sender.js`](snippets/twilio-sms-sender.js) | Sends an SMS through Twilio's REST API without the SDK — E.164 normalization, Messaging Service support, clear error codes. |
+| [`snippets/pkr-formatter.js`](snippets/pkr-formatter.js) | Formats PKR amounts with lakh/crore grouping (Rs 1,50,000) and an optional short form (Rs 1.5 lakh). |
 
 ## Why
 
